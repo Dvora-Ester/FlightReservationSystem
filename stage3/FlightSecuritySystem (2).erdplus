@@ -1,0 +1,776 @@
+{
+  "diagramType": 2,
+  "data": {
+    "nodes": [
+      {
+        "id": "5e24cfff-2915-458b-adfe-0786674cd396",
+        "type": "Table",
+        "position": {
+          "x": 117.29171744730398,
+          "y": -200.83705647730108
+        },
+        "data": {
+          "label": "SECURITY_STAFF",
+          "isConnectable": true,
+          "columns": [
+            {
+              "id": "dd769182-735a-4641-8a2f-6422ec74108b",
+              "name": "Staff_ID",
+              "type": "INT",
+              "position": 0,
+              "size": "0",
+              "isPrimaryKey": true,
+              "isOptional": false,
+              "isUnique": false
+            },
+            {
+              "id": "34bab0bb-f96d-4dc3-91ab-6b904f61da00",
+              "name": "First_Name",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "isPrimaryKey": false,
+              "size": "50",
+              "isUnique": false
+            },
+            {
+              "id": "f594065e-7049-4648-8e91-74d798b47cc7",
+              "name": "Last_Name",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "isPrimaryKey": false,
+              "size": "50",
+              "isUnique": false
+            },
+            {
+              "id": "b68850f1-2ec6-4e8d-b2d6-99fdde03d6e4",
+              "name": "Employee_Number",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "isPrimaryKey": false,
+              "isUnique": true,
+              "size": "30"
+            },
+            {
+              "id": "c9d3dafa-2a37-495e-88f1-040b1879cf19",
+              "name": "Staff_Type",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "isPrimaryKey": false,
+              "isUnique": false,
+              "size": "50"
+            },
+            {
+              "id": "32bc790b-7b13-40bd-872c-8d27cba9cb9c",
+              "name": "Hire_Date",
+              "type": "DATE",
+              "position": 0,
+              "isPrimaryKey": false,
+              "isUnique": false
+            },
+            {
+              "id": "13ff2422-4f09-461c-bd7d-e43880708608",
+              "name": "Phone",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "isPrimaryKey": false,
+              "isUnique": false,
+              "size": "20"
+            },
+            {
+              "id": "bbdc68c7-95ae-428c-8bcd-5a65ed5f28a8",
+              "name": "Employment_Status",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "isPrimaryKey": false,
+              "isUnique": false,
+              "size": "30"
+            }
+          ],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 223
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "aab02ba3-9059-4aa0-8bb7-407fecbe45d3",
+        "type": "Table",
+        "position": {
+          "x": 513.6493357565275,
+          "y": 159.5282545238661
+        },
+        "data": {
+          "label": "SECURITY_CHECKPOINTS",
+          "isConnectable": true,
+          "columns": [
+            {
+              "id": "b75aacbb-1e42-4395-9bf7-3ed3d9b78e2e",
+              "name": "Checkpoint_ID",
+              "type": "INT",
+              "position": 0,
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "f70325e6-f195-49b8-a850-6f542a715ed2",
+              "name": "Checkpoint_Name",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "100",
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "3f6f1eac-d8fd-43f0-ba90-a5035b46b705",
+              "name": "Terminal_Number",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "20",
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "674732c3-b6a5-4f7c-a90f-08ad928bc51a",
+              "name": "Location",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "150",
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "9d7cc8f8-2479-4375-a7a6-3b1684253caf",
+              "name": "Checkpoint_Type",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "50",
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "ce78efdf-9700-4ff6-8a2d-f8450582d574",
+              "name": "Checkpoint_Status",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "30",
+              "isPrimaryKey": false,
+              "isOptional": false
+            }
+          ],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 173
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "efcd9cf2-11b9-4082-ad65-1a9fcbb5d74e",
+        "type": "Table",
+        "position": {
+          "x": 979.3975015926657,
+          "y": -172.82166032363492
+        },
+        "data": {
+          "label": "PASSENGERS",
+          "isConnectable": true,
+          "columns": [
+            {
+              "id": "c7bfea64-c13e-400d-96dd-0f17fa1cee0f",
+              "name": "Passenger_ID",
+              "type": "INT",
+              "position": 0,
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "a3ac8913-6ca9-4b3b-a9d1-640b53762b41",
+              "name": "Full_Name",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "100",
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "0a05a0ba-10c6-4b28-9b63-7f0dd74a93d2",
+              "name": "Nationality",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "50",
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "8bce1dfa-0de2-4ff3-8b33-3dce0c17c329",
+              "name": "Date_Of_Birth",
+              "type": "DATE",
+              "position": 0,
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "b993a87b-d060-475a-ba81-1917b099c056",
+              "name": "Flight_ID",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "30",
+              "isPrimaryKey": false,
+              "isOptional": true
+            },
+            {
+              "id": "0015eb32-604c-4b29-a1f1-9b4c434f4a43",
+              "name": "Phone",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "20",
+              "isPrimaryKey": false,
+              "isOptional": true
+            }
+          ],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 173
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "dabe20f7-4658-465e-96d9-01be44ddaa74",
+        "type": "Table",
+        "position": {
+          "x": 483.7660928454703,
+          "y": -162.52562460183358
+        },
+        "data": {
+          "label": "SECURITY_CHECKS",
+          "isConnectable": true,
+          "columns": [
+            {
+              "id": "e9e4a399-b1be-4595-87ac-a87baea710c5",
+              "name": "Check_ID",
+              "type": "INT",
+              "position": 0,
+              "isOptional": false,
+              "isPrimaryKey": true
+            },
+            {
+              "id": "1beb4d24-f7b2-4bcf-b016-8f4ee4e0c436",
+              "name": "Check_Date",
+              "type": "DATE",
+              "position": 0,
+              "isOptional": false,
+              "isPrimaryKey": false
+            },
+            {
+              "id": "a57d89c8-ddac-4fb4-b816-9f6652aeba0d",
+              "name": "Check_Time",
+              "type": "Custom",
+              "position": 0,
+              "size": "TIME",
+              "isOptional": false,
+              "isPrimaryKey": false
+            },
+            {
+              "id": "4df007eb-94a2-4086-bf9b-b3933eabee8d",
+              "name": "Check_Result",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "size": "50",
+              "isOptional": false,
+              "isPrimaryKey": false
+            },
+            {
+              "id": "fc86b93e-775b-4cf5-b760-8477d963034a",
+              "name": "Check_Notes",
+              "type": "Custom",
+              "position": 0,
+              "size": "TEXT",
+              "isOptional": true,
+              "isPrimaryKey": false
+            },
+            {
+              "id": "fk_e13a4bd4-d781-494f-9e62-6849fea11ea6",
+              "name": "fk_PASSENGERS",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "bc7f29e6-7395-40f4-839d-c1857d2d345e",
+                "sourceTableId": "efcd9cf2-11b9-4082-ad65-1a9fcbb5d74e",
+                "columns": [
+                  {
+                    "id": "fk_c7bfea64-c13e-400d-96dd-0f17fa1cee0f",
+                    "name": "Passenger_ID",
+                    "type": "INT"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fk_05b68a90-5c0f-4d26-97e9-f7983c188b09",
+              "name": "fk_SECURITY_CHECKPOINTS",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "1bf9c19f-31f4-46e0-8d7e-2eeeb529915c",
+                "sourceTableId": "aab02ba3-9059-4aa0-8bb7-407fecbe45d3",
+                "columns": [
+                  {
+                    "id": "fk_b75aacbb-1e42-4395-9bf7-3ed3d9b78e2e",
+                    "name": "Checkpoint_ID",
+                    "type": "INT"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fk_fdc96531-e362-4ad4-af7a-3b7ac0b688b9",
+              "name": "fk_SECURITY_STAFF",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "0776313e-6fec-4ca8-96c3-fa9340157893",
+                "sourceTableId": "5e24cfff-2915-458b-adfe-0786674cd396",
+                "columns": [
+                  {
+                    "id": "fk_dd769182-735a-4641-8a2f-6422ec74108b",
+                    "name": "Staff_ID",
+                    "type": "INT",
+                    "size": "0"
+                  }
+                ]
+              }
+            }
+          ],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 223
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "25dbed89-6a30-4475-8125-234ec2ddb271",
+        "type": "Table",
+        "position": {
+          "x": 943.7003884718728,
+          "y": 89.85939534110742
+        },
+        "data": {
+          "label": "TRAVEL_DOCUMENTS",
+          "isConnectable": true,
+          "columns": [
+            {
+              "id": "ed87cc03-ebbb-4480-8512-88df58ab41e1",
+              "name": "Document_ID",
+              "type": "INT",
+              "position": 0,
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "8e36a511-3df4-4ef7-9088-07d7fcff8102",
+              "name": "Document_Number",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "isPrimaryKey": false,
+              "size": "50",
+              "isOptional": false
+            },
+            {
+              "id": "9e4cc850-6720-429e-9be4-2da88d04c923",
+              "name": "Document_Type",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "isPrimaryKey": false,
+              "size": "30",
+              "isOptional": false
+            },
+            {
+              "id": "306cf8ce-9380-45ad-b199-0a6dc09c9918",
+              "name": "Issuing_Country",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "isPrimaryKey": false,
+              "size": "50",
+              "isOptional": false
+            },
+            {
+              "id": "c00a4e23-02db-4fc4-bab5-1a756ea84080",
+              "name": "Valid_From",
+              "type": "DATE",
+              "position": 0,
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "c850abb7-06df-4287-8ae3-5eb0b01b4393",
+              "name": "Document_Status",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "isPrimaryKey": false,
+              "size": "30",
+              "isOptional": false
+            },
+            {
+              "id": "a1259ad0-a118-420c-a30c-4ec2d1ebdc11",
+              "name": "Destination_Country",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "isPrimaryKey": false,
+              "size": "50",
+              "isOptional": true
+            },
+            {
+              "id": "8d6b0036-b1ba-4856-8360-3ead856a58bc",
+              "name": "Valid_To",
+              "type": "DATE",
+              "position": 0,
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "0322a016-0532-4c3c-8e4e-5184b577251a",
+              "name": "Visa_Category",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "isPrimaryKey": false,
+              "size": "50",
+              "isOptional": true
+            },
+            {
+              "id": "ef93ab61-b97a-462b-a32f-efa989932596",
+              "name": "Number_Of_Entries",
+              "type": "INT",
+              "position": 0,
+              "isPrimaryKey": false,
+              "isOptional": true
+            },
+            {
+              "id": "632c9617-8a87-4116-adc6-4b8ed436c456",
+              "name": "Permit_Type",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "isPrimaryKey": false,
+              "size": "50",
+              "isOptional": true
+            },
+            {
+              "id": "7285ff13-2ff1-416b-9a6f-a95217ae6bcc",
+              "name": "Issue_Date",
+              "type": "DATE",
+              "position": 0,
+              "isOptional": false
+            },
+            {
+              "id": "fk_08567d99-88d3-4ab8-8add-2889fdf5eb0c",
+              "name": "fk_PASSENGERS",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "f264efc5-5695-43ba-9e42-1ccde3fd3011",
+                "sourceTableId": "efcd9cf2-11b9-4082-ad65-1a9fcbb5d74e",
+                "columns": [
+                  {
+                    "id": "fk_c7bfea64-c13e-400d-96dd-0f17fa1cee0f",
+                    "name": "Passenger_ID",
+                    "type": "INT"
+                  }
+                ]
+              }
+            }
+          ],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 347
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "37b12b8a-0d29-4900-96f9-20b8eb5cf297",
+        "type": "Table",
+        "position": {
+          "x": 116.94217932027834,
+          "y": 93.37844846688648
+        },
+        "data": {
+          "label": "SECURITY_INCIDENTS",
+          "isConnectable": true,
+          "columns": [
+            {
+              "id": "397e68fe-66db-441a-9908-5410e0e03290",
+              "name": "Incident_ID",
+              "type": "INT",
+              "position": 0,
+              "isPrimaryKey": true,
+              "isOptional": false
+            },
+            {
+              "id": "381c8d34-da07-4c67-920b-37b325f03d0e",
+              "name": "Incident_Type",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "isPrimaryKey": false,
+              "size": "50",
+              "isOptional": false
+            },
+            {
+              "id": "7e725e1f-4483-4880-a967-8f27a957f3f8",
+              "name": "Incident_Date",
+              "type": "DATE",
+              "position": 0,
+              "isPrimaryKey": false,
+              "isOptional": false
+            },
+            {
+              "id": "bb2b605f-46fd-4ce7-a27e-a0b9655a7914",
+              "name": "Incident_Time",
+              "type": "Custom",
+              "position": 0,
+              "isPrimaryKey": false,
+              "size": "TIME",
+              "isOptional": false
+            },
+            {
+              "id": "718644c8-6572-4021-b75e-5a740a012123",
+              "name": "Severity_Level",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "isPrimaryKey": false,
+              "size": "30",
+              "isOptional": false
+            },
+            {
+              "id": "05db60e7-5dbb-427d-93fa-1299bde942b0",
+              "name": "Description",
+              "type": "Custom",
+              "position": 0,
+              "isPrimaryKey": false,
+              "size": "TEXT",
+              "isOptional": false
+            },
+            {
+              "id": "0f8a2b96-9329-4136-9662-30ebc28a8750",
+              "name": "Incident_Status",
+              "type": "VARCHAR(n)",
+              "position": 0,
+              "isPrimaryKey": false,
+              "size": "30",
+              "isOptional": false
+            },
+            {
+              "id": "fk_2b73a04f-181d-47b3-8704-11af19c44c26",
+              "name": "fk_SECURITY_CHECKPOINTS",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "b52751e0-c0eb-45a9-890f-39e3570c5a33",
+                "sourceTableId": "aab02ba3-9059-4aa0-8bb7-407fecbe45d3",
+                "columns": [
+                  {
+                    "id": "fk_b75aacbb-1e42-4395-9bf7-3ed3d9b78e2e",
+                    "name": "Checkpoint_ID",
+                    "type": "INT"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "fk_64426056-81cc-45b7-bcac-c6649b952acf",
+              "name": "fk_SECURITY_STAFF",
+              "type": "None",
+              "isForeignKey": true,
+              "foreignKeyProps": {
+                "foreignKeyGroupId": "9b3ef6eb-7e92-4aef-a62a-33ba4cc8ada1",
+                "sourceTableId": "5e24cfff-2915-458b-adfe-0786674cd396",
+                "columns": [
+                  {
+                    "id": "fk_dd769182-735a-4641-8a2f-6422ec74108b",
+                    "name": "Staff_ID",
+                    "type": "INT",
+                    "size": "0"
+                  }
+                ]
+              }
+            }
+          ],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 240,
+          "height": 248
+        },
+        "selected": false,
+        "dragging": false
+      }
+    ],
+    "edges": [
+      {
+        "id": "efcd9cf2-11b9-4082-ad65-1a9fcbb5d74e->dabe20f7-4658-465e-96d9-01be44ddaa74_bc7f29e6-7395-40f4-839d-c1857d2d345e",
+        "type": "Relational",
+        "source": "efcd9cf2-11b9-4082-ad65-1a9fcbb5d74e",
+        "targetHandle": "foreign-key-handle-bc7f29e6-7395-40f4-839d-c1857d2d345e",
+        "target": "dabe20f7-4658-465e-96d9-01be44ddaa74",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "bc7f29e6-7395-40f4-839d-c1857d2d345e",
+            "sourceTableId": "efcd9cf2-11b9-4082-ad65-1a9fcbb5d74e",
+            "columns": [
+              {
+                "id": "fk_c7bfea64-c13e-400d-96dd-0f17fa1cee0f",
+                "name": "Passenger_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "aab02ba3-9059-4aa0-8bb7-407fecbe45d3->37b12b8a-0d29-4900-96f9-20b8eb5cf297_b52751e0-c0eb-45a9-890f-39e3570c5a33",
+        "type": "Relational",
+        "source": "aab02ba3-9059-4aa0-8bb7-407fecbe45d3",
+        "targetHandle": "foreign-key-handle-b52751e0-c0eb-45a9-890f-39e3570c5a33",
+        "target": "37b12b8a-0d29-4900-96f9-20b8eb5cf297",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "b52751e0-c0eb-45a9-890f-39e3570c5a33",
+            "sourceTableId": "aab02ba3-9059-4aa0-8bb7-407fecbe45d3",
+            "columns": [
+              {
+                "id": "fk_b75aacbb-1e42-4395-9bf7-3ed3d9b78e2e",
+                "name": "Checkpoint_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "aab02ba3-9059-4aa0-8bb7-407fecbe45d3->dabe20f7-4658-465e-96d9-01be44ddaa74_1bf9c19f-31f4-46e0-8d7e-2eeeb529915c",
+        "type": "Relational",
+        "source": "aab02ba3-9059-4aa0-8bb7-407fecbe45d3",
+        "targetHandle": "foreign-key-handle-1bf9c19f-31f4-46e0-8d7e-2eeeb529915c",
+        "target": "dabe20f7-4658-465e-96d9-01be44ddaa74",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "1bf9c19f-31f4-46e0-8d7e-2eeeb529915c",
+            "sourceTableId": "aab02ba3-9059-4aa0-8bb7-407fecbe45d3",
+            "columns": [
+              {
+                "id": "fk_b75aacbb-1e42-4395-9bf7-3ed3d9b78e2e",
+                "name": "Checkpoint_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "efcd9cf2-11b9-4082-ad65-1a9fcbb5d74e->25dbed89-6a30-4475-8125-234ec2ddb271_f264efc5-5695-43ba-9e42-1ccde3fd3011",
+        "type": "Relational",
+        "source": "efcd9cf2-11b9-4082-ad65-1a9fcbb5d74e",
+        "targetHandle": "foreign-key-handle-f264efc5-5695-43ba-9e42-1ccde3fd3011",
+        "target": "25dbed89-6a30-4475-8125-234ec2ddb271",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "f264efc5-5695-43ba-9e42-1ccde3fd3011",
+            "sourceTableId": "efcd9cf2-11b9-4082-ad65-1a9fcbb5d74e",
+            "columns": [
+              {
+                "id": "fk_c7bfea64-c13e-400d-96dd-0f17fa1cee0f",
+                "name": "Passenger_ID",
+                "type": "INT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "5e24cfff-2915-458b-adfe-0786674cd396->dabe20f7-4658-465e-96d9-01be44ddaa74_0776313e-6fec-4ca8-96c3-fa9340157893",
+        "type": "Relational",
+        "source": "5e24cfff-2915-458b-adfe-0786674cd396",
+        "targetHandle": "foreign-key-handle-0776313e-6fec-4ca8-96c3-fa9340157893",
+        "target": "dabe20f7-4658-465e-96d9-01be44ddaa74",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "0776313e-6fec-4ca8-96c3-fa9340157893",
+            "sourceTableId": "5e24cfff-2915-458b-adfe-0786674cd396",
+            "columns": [
+              {
+                "id": "fk_dd769182-735a-4641-8a2f-6422ec74108b",
+                "name": "Staff_ID",
+                "type": "INT",
+                "size": "0"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "5e24cfff-2915-458b-adfe-0786674cd396->37b12b8a-0d29-4900-96f9-20b8eb5cf297_9b3ef6eb-7e92-4aef-a62a-33ba4cc8ada1",
+        "type": "Relational",
+        "source": "5e24cfff-2915-458b-adfe-0786674cd396",
+        "targetHandle": "foreign-key-handle-9b3ef6eb-7e92-4aef-a62a-33ba4cc8ada1",
+        "target": "37b12b8a-0d29-4900-96f9-20b8eb5cf297",
+        "markerStart": {
+          "type": "arrow"
+        },
+        "data": {
+          "foreignKeyProps": {
+            "foreignKeyGroupId": "9b3ef6eb-7e92-4aef-a62a-33ba4cc8ada1",
+            "sourceTableId": "5e24cfff-2915-458b-adfe-0786674cd396",
+            "columns": [
+              {
+                "id": "fk_dd769182-735a-4641-8a2f-6422ec74108b",
+                "name": "Staff_ID",
+                "type": "INT",
+                "size": "0"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "viewport": {
+      "x": 300.31500193804277,
+      "y": 185.4999206850174,
+      "zoom": 0.509325848738822
+    }
+  },
+  "name": "FlightSecuritySystem",
+  "folder": {
+    "name": "Diagrams",
+    "folderType": 1,
+    "depth": 0,
+    "id": 481142
+  },
+  "id": 762780,
+  "updatedAtTimestamp": 1796372897
+}
