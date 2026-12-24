@@ -26,8 +26,8 @@
         "id": "e2dc4da7-5c4b-4113-8f2d-730a06dd95cc",
         "type": "Entity",
         "position": {
-          "x": 70.42254893486827,
-          "y": 495.51739676617683
+          "x": 103.0058476027937,
+          "y": 483.87973909488306
         },
         "data": {
           "label": "SECURITY_CHECKPOINTS",
@@ -46,7 +46,7 @@
         "id": "5a3f7662-ae9f-4165-b7a4-c565319aa995",
         "type": "Entity",
         "position": {
-          "x": 413.3606346371881,
+          "x": 467.3606346371881,
           "y": 257.01501401961
         },
         "data": {
@@ -66,8 +66,8 @@
         "id": "ea3233c3-16e0-4a65-8bc8-c5fcb7d7b3e7",
         "type": "Entity",
         "position": {
-          "x": 62.77340299022042,
-          "y": 99.5300592618975
+          "x": 97.12906783556178,
+          "y": 96.18048482892199
         },
         "data": {
           "label": "SECURITY_CHECKS",
@@ -86,8 +86,8 @@
         "id": "f8c2d861-7aea-472b-b42c-41b1be4e20b8",
         "type": "Entity",
         "position": {
-          "x": 684.9051596519687,
-          "y": 270.0611772447196
+          "x": 770.9051596519687,
+          "y": 254.0611772447196
         },
         "data": {
           "label": "TRAVEL_DOCUMENTS",
@@ -106,8 +106,8 @@
         "id": "6a0afcf0-a628-44e7-b57b-5275f89fd780",
         "type": "Entity",
         "position": {
-          "x": -550.6556255284607,
-          "y": 473.4429063178449
+          "x": -551.3182319202169,
+          "y": 475.0872414725036
         },
         "data": {
           "label": "SECURITY_INCIDENTS",
@@ -561,71 +561,6 @@
         "dragging": false
       },
       {
-        "id": "854ed34f-d278-4141-a1ea-f1c4d864f633",
-        "parentId": "ea3233c3-16e0-4a65-8bc8-c5fcb7d7b3e7",
-        "type": "Attribute",
-        "position": {
-          "x": 109.5222912526313,
-          "y": 217.20400830099987
-        },
-        "data": {
-          "label": "Passenger_ID",
-          "types": [],
-          "isSelected": false,
-          "isConnectable": false
-        },
-        "measured": {
-          "width": 100,
-          "height": 50
-        },
-        "selected": false,
-        "dragging": false
-      },
-      {
-        "id": "0a9690e3-1959-45fd-9df8-937ea1d94dc6",
-        "parentId": "ea3233c3-16e0-4a65-8bc8-c5fcb7d7b3e7",
-        "type": "Attribute",
-        "position": {
-          "x": 117.08424956235376,
-          "y": 150.117760875743
-        },
-        "data": {
-          "label": "Checkpoint_ID",
-          "types": [],
-          "isSelected": false,
-          "isConnectable": false
-        },
-        "measured": {
-          "width": 100,
-          "height": 50
-        },
-        "selected": false,
-        "dragging": false
-      },
-      {
-        "id": "633673c8-e2ed-4869-b156-ea64bdb227f4",
-        "parentId": "ea3233c3-16e0-4a65-8bc8-c5fcb7d7b3e7",
-        "type": "Attribute",
-        "position": {
-          "x": 112.76118845062072,
-          "y": 89.71710524533034
-        },
-        "data": {
-          "label": "Staff_ID",
-          "types": {
-            "Unique": false
-          },
-          "isSelected": false,
-          "isConnectable": false
-        },
-        "measured": {
-          "width": 100,
-          "height": 50
-        },
-        "selected": false,
-        "dragging": false
-      },
-      {
         "id": "7b5c7edd-4e86-443b-8bad-49f1a4036d9f",
         "parentId": "ea3233c3-16e0-4a65-8bc8-c5fcb7d7b3e7",
         "type": "Attribute",
@@ -735,27 +670,6 @@
         "dragging": false
       },
       {
-        "id": "1713e697-5c76-4b9b-8866-926cf0241182",
-        "parentId": "f8c2d861-7aea-472b-b42c-41b1be4e20b8",
-        "type": "Attribute",
-        "position": {
-          "x": 182.45033266341053,
-          "y": 300.2058276152091
-        },
-        "data": {
-          "label": "Passenger_ID",
-          "types": [],
-          "isSelected": false,
-          "isConnectable": false
-        },
-        "measured": {
-          "width": 100,
-          "height": 50
-        },
-        "selected": false,
-        "dragging": false
-      },
-      {
         "id": "93ed54bb-42ee-4ec7-9cc5-dcc0be00833b",
         "parentId": "f8c2d861-7aea-472b-b42c-41b1be4e20b8",
         "type": "Attribute",
@@ -765,7 +679,9 @@
         },
         "data": {
           "label": "Permit_Type",
-          "types": [],
+          "types": {
+            "Optional": true
+          },
           "isSelected": false,
           "isConnectable": false
         },
@@ -786,7 +702,9 @@
         },
         "data": {
           "label": "Number_Of_Entries",
-          "types": [],
+          "types": {
+            "Optional": true
+          },
           "isSelected": false,
           "isConnectable": false
         },
@@ -807,7 +725,9 @@
         },
         "data": {
           "label": "Visa_Category",
-          "types": [],
+          "types": {
+            "Optional": true
+          },
           "isSelected": false,
           "isConnectable": false
         },
@@ -849,7 +769,9 @@
         },
         "data": {
           "label": "Destination_Country",
-          "types": [],
+          "types": {
+            "Optional": true
+          },
           "isSelected": false,
           "isConnectable": false
         },
@@ -999,48 +921,6 @@
           "types": {
             "Unique": true
           },
-          "isSelected": false,
-          "isConnectable": false
-        },
-        "measured": {
-          "width": 100,
-          "height": 50
-        },
-        "selected": false,
-        "dragging": false
-      },
-      {
-        "id": "73f15fd4-083c-4c07-adb2-6d9eaa252d00",
-        "parentId": "6a0afcf0-a628-44e7-b57b-5275f89fd780",
-        "type": "Attribute",
-        "position": {
-          "x": 195.5879594132332,
-          "y": 281.1608429440758
-        },
-        "data": {
-          "label": "Staff_ID",
-          "types": [],
-          "isSelected": false,
-          "isConnectable": false
-        },
-        "measured": {
-          "width": 100,
-          "height": 50
-        },
-        "selected": false,
-        "dragging": false
-      },
-      {
-        "id": "0aec0b4d-5451-428b-a2a5-6236d07583cc",
-        "parentId": "6a0afcf0-a628-44e7-b57b-5275f89fd780",
-        "type": "Attribute",
-        "position": {
-          "x": 191.26464928036796,
-          "y": 221.64326503645765
-        },
-        "data": {
-          "label": "Checkpoint_ID",
-          "types": [],
           "isSelected": false,
           "isConnectable": false
         },
@@ -1216,7 +1096,7 @@
           },
           "targetEntityDetails": {
             "id": "ea3233c3-16e0-4a65-8bc8-c5fcb7d7b3e7",
-            "maxCardinality": "One",
+            "maxCardinality": "Many",
             "minCardinality": "Optional"
           },
           "isSelected": false,
@@ -1233,8 +1113,8 @@
         "id": "889c5e0c-7fd5-47cb-ad28-aaf0af374e76",
         "type": "Relationship",
         "position": {
-          "x": 61.47371941212137,
-          "y": 307.71781275296416
+          "x": 101.47371941212137,
+          "y": 293.71781275296416
         },
         "data": {
           "label": "TAKES_PLACE_AT",
@@ -1262,8 +1142,8 @@
         "id": "ded2292a-62cf-4d8d-8d69-d7d94130d3e3",
         "type": "Relationship",
         "position": {
-          "x": 411.17418200731726,
-          "y": 100.01078648076603
+          "x": 467.17418200731726,
+          "y": 86.26078648076603
         },
         "data": {
           "label": "UNDERGOES",
@@ -1291,8 +1171,8 @@
         "id": "dd89bf22-bfdd-45a5-8db6-f104234d7a13",
         "type": "Relationship",
         "position": {
-          "x": 550.954045543112,
-          "y": 260.81625850136186
+          "x": 604.954045543112,
+          "y": 262.81625850136186
         },
         "data": {
           "label": "HAS",
@@ -1320,8 +1200,8 @@
         "id": "33bc4531-1e81-43ce-b0b4-df45882e0db5",
         "type": "Relationship",
         "position": {
-          "x": -200.37782839629136,
-          "y": 498.0082229975019
+          "x": -182.09825085677357,
+          "y": 798.8660884893227
         },
         "data": {
           "label": "OCCURS_AT",
@@ -1497,24 +1377,6 @@
         "target": "aa7e6401-616b-4d6a-abbc-9308a911af2e"
       },
       {
-        "id": "299c3cd9-a241-4354-9ce2-0b1d99f4435d",
-        "type": "Attribute",
-        "source": "ea3233c3-16e0-4a65-8bc8-c5fcb7d7b3e7",
-        "target": "854ed34f-d278-4141-a1ea-f1c4d864f633"
-      },
-      {
-        "id": "e2941819-35ab-4021-afb7-5f8873229d92",
-        "type": "Attribute",
-        "source": "ea3233c3-16e0-4a65-8bc8-c5fcb7d7b3e7",
-        "target": "0a9690e3-1959-45fd-9df8-937ea1d94dc6"
-      },
-      {
-        "id": "bd09c2fc-9be8-4c71-9fb2-28b36a715f6f",
-        "type": "Attribute",
-        "source": "ea3233c3-16e0-4a65-8bc8-c5fcb7d7b3e7",
-        "target": "633673c8-e2ed-4869-b156-ea64bdb227f4"
-      },
-      {
         "id": "cf23c384-b85f-4013-80dd-4257117a8c4b",
         "type": "Attribute",
         "source": "ea3233c3-16e0-4a65-8bc8-c5fcb7d7b3e7",
@@ -1543,12 +1405,6 @@
         "type": "Attribute",
         "source": "ea3233c3-16e0-4a65-8bc8-c5fcb7d7b3e7",
         "target": "e33052fc-88b7-451b-9ad8-da79ee7e621d"
-      },
-      {
-        "id": "e7f465b5-fc87-4969-90df-9866c6afeea5",
-        "type": "Attribute",
-        "source": "f8c2d861-7aea-472b-b42c-41b1be4e20b8",
-        "target": "1713e697-5c76-4b9b-8866-926cf0241182"
       },
       {
         "id": "7fbf7bc0-38ef-406c-96e4-98877290ca6e",
@@ -1623,18 +1479,6 @@
         "target": "cd22d224-41dd-4960-8d7d-2cbfc4ba2e69"
       },
       {
-        "id": "5b439069-5c50-48c1-88c4-a81b86bac8c0",
-        "type": "Attribute",
-        "source": "6a0afcf0-a628-44e7-b57b-5275f89fd780",
-        "target": "73f15fd4-083c-4c07-adb2-6d9eaa252d00"
-      },
-      {
-        "id": "25f0ce5c-2630-4e02-9802-8b1eb9a4d74a",
-        "type": "Attribute",
-        "source": "6a0afcf0-a628-44e7-b57b-5275f89fd780",
-        "target": "0aec0b4d-5451-428b-a2a5-6236d07583cc"
-      },
-      {
         "id": "ed6781b6-d49e-4db7-a844-640c3d33df87",
         "type": "Attribute",
         "source": "6a0afcf0-a628-44e7-b57b-5275f89fd780",
@@ -1694,7 +1538,7 @@
         "target": "ea3233c3-16e0-4a65-8bc8-c5fcb7d7b3e7",
         "data": {
           "id": "1f087f12-bb15-49b9-92d6-ceac6cb9e45e->ea3233c3-16e0-4a65-8bc8-c5fcb7d7b3e7",
-          "maxCardinality": "One",
+          "maxCardinality": "Many",
           "minCardinality": "Optional"
         }
       },
@@ -1810,9 +1654,9 @@
       }
     ],
     "viewport": {
-      "x": 658.3892554630563,
-      "y": 137.14416318930847,
-      "zoom": 0.5352907269227982
+      "x": 651.1614716297619,
+      "y": 164.21869569494197,
+      "zoom": 0.5672868095499917
     }
   },
   "name": "FlightSecuritySystem",
@@ -1823,5 +1667,5 @@
     "id": 477282
   },
   "id": 762801,
-  "updatedAtTimestamp": 1796496176
+  "updatedAtTimestamp": 1796803065
 }
