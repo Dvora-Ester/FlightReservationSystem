@@ -107,4 +107,25 @@ The screenshot shows pgAdmin query results used to verify restored tables and re
 
 ![Post-restore verification](./pictures/תהליך%20שחזור.jpg)
 
+## Stage 3: Integration and Views
+
+Integration of our Flight Reservation System with the Security Check system
+(SecurityCheckDB) using foreign tables (postgres_fdw).
+The `passenger_link` table connects passengers between the two databases.
+
+### Files (stage3 folder)
+- `Integrate.sql` - connection, foreign tables, linking table and trigger
+- `Views.sql` - two views and four queries on them
+- `backup3` - backup of the main database
+- `Project_Report_Stage_3` - Stage 3 report
+- DSD and ERD diagrams
+
+### Restore instructions
+1. Create a database named `security_db` and restore the Security system backup into it.
+2. Restore `backup3` into the main database using `pg_restore`.
+3. Recreate the user mapping (not included in the backup for security reasons):
+
+       CREATE USER MAPPING FOR CURRENT_USER
+           SERVER security_server
+           OPTIONS (user 'DB_USER', password 'DB_PASSWORD');
 
