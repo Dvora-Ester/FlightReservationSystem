@@ -199,19 +199,19 @@ $$ LANGUAGE plpgsql;
 
 **Screenshot 1**
 
-![Screenshot 1](picture/fn_flight_manifest.png)
+![Screenshot 1](./pictures/fn_flight_manifest.png)
 
 **Screenshot 2**
 
-![Screenshot 2](picture/fn_flight_manifest1.png)
+![Screenshot 2](./pictures/fn_flight_manifest1.png)
 
 **Screenshot 3**
 
-![Screenshot 3](picture/fn_flight_manifest2.png)
+![Screenshot 3](./pictures/fn_flight_manifest2.png)
 
 **Screenshot 4**
 
-![Screenshot 4](picture/fn_flight_manifest3.png)
+![Screenshot 4](./pictures/fn_flight_manifest3.png)
 
 <a id="fn_passenger_total"></a>
 
@@ -276,15 +276,15 @@ $$ LANGUAGE plpgsql;
 
 **Screenshot 1**
 
-![Screenshot 1](picture/fn_passenger_total.png)
+![Screenshot 1](./pictures/fn_passenger_total.png)
 
 **Screenshot 2**
 
-![Screenshot 2](picture/fn_passenger_total1.png)
+![Screenshot 2](./pictures/fn_passenger_total1.png)
 
 **Exception**
 
-![Exception](picture/fn_passenger_total_err.png)
+![Exception](./pictures/fn_passenger_total_err.png)
 
 <a id="pr_book_ticket"></a>
 
@@ -380,23 +380,23 @@ $$ LANGUAGE plpgsql;
 
 **Screenshot 1**
 
-![Screenshot 1](picture/pr_book_ticket.png)
+![Screenshot 1](./pictures/pr_book_ticket.png)
 
 **Screenshot 2**
 
-![Screenshot 2](picture/pr_book_ticket1.png)
+![Screenshot 2](./pictures/pr_book_ticket1.png)
 
 **Screenshot 3**
 
-![Screenshot 3](picture/pr_book_ticket2.png)
+![Screenshot 3](./pictures/pr_book_ticket2.png)
 
 **Screenshot 4**
 
-![Screenshot 4](picture/pr_book_ticket3.png)
+![Screenshot 4](./pictures/pr_book_ticket3.png)
 
 **Exception**
 
-![Exception](picture/pr_book_ticket_err.png)
+![Exception](./pictures/pr_book_ticket_err.png)
 
 <a id="pr_cancel_flight"></a>
 
@@ -459,15 +459,15 @@ $$ LANGUAGE plpgsql;
 
 **Screenshot 1**
 
-![Screenshot 1](picture/pr_cancel_flight.png)
+![Screenshot 1](./pictures/pr_cancel_flight.png)
 
 **Screenshot 2**
 
-![Screenshot 2](picture/pr_cancel_flight1.png)
+![Screenshot 2](./pictures/pr_cancel_flight1.png)
 
 **Exception**
 
-![Exception](picture/pr_cancel_flight_err.png)
+![Exception](./pictures/pr_cancel_flight_err.png)
 
 <a id="trg_baggage_weight"></a>
 
@@ -513,15 +513,15 @@ CREATE TRIGGER trg_baggage_weight
 
 **Screenshot 1**
 
-![Screenshot 1](picture/trg_baggage_weight.png)
+![Screenshot 1](./pictures/trg_baggage_weight.png)
 
 **Screenshot 2**
 
-![Screenshot 2](picture/trg_baggage_weight1.png)
+![Screenshot 2](./pictures/trg_baggage_weight1.png)
 
 **Screenshot 3**
 
-![Screenshot 3](picture/trg_baggage_weight2.png)
+![Screenshot 3](./pictures/trg_baggage_weight2.png)
 
 <a id="trg_flight_update"></a>
 
@@ -615,7 +615,7 @@ $$;
 
 **Execution of main program 1**
 
-![Execution of main program 1](picture/MAIN1.png)
+![Execution of main program 1](./pictures/MAIN1.png)
 
 <a id="main_cancel_flight"></a>
 
@@ -664,7 +664,7 @@ $$;
 
 **Execution of main program 2**
 
-![Execution of main program 2](picture/MAIN2.png)
+![Execution of main program 2](./pictures/MAIN2.png)
 
 ## Backup
 
