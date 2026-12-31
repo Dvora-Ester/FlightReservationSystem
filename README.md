@@ -130,7 +130,7 @@ The `passenger_link` table connects passengers between the two databases.
            OPTIONS (user 'DB_USER', password 'DB_PASSWORD');
 
 
-          # Project Report – Stage 4: PL/pgSQL Programming
+# Project Report – Stage 4: PL/pgSQL Programming
 
 In this stage we wrote programs on the integrated database (the flight system and the security check system) built in Stage 3: 2 functions, 2 procedures, 2 triggers and 2 main programs.
 
@@ -668,4 +668,4 @@ $$;
 
 ## Backup
 
-The updated database backup is in the file `backup4`.
+The updated database backup is in the file `backup4`.        
